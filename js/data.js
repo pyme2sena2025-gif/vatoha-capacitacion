@@ -297,6 +297,10 @@ const PORTAL_CURSOS = [
         numero: 'MÓDULO 3',
         titulo: 'Delegación y acompañamiento',
         duracion: '2 horas',
+        video: {
+              titulo: 'Liderazgo y Motivación',
+              url: 'assets/modulo1.2.3.mp4'
+            },
         temas: [
           'Beneficios de delegar y acompañar',
           'Herramientas prácticas de delegación',
