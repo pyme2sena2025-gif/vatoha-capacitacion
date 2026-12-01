@@ -1229,3 +1229,35 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+/* Botón de ingreso y video lado a lado en la cabecera de Cursos */
+.courses-cta-video-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.courses-inline-video {
+  flex: 1 1 260px;
+  max-width: 360px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0b2225;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 24px rgba(15, 92, 92, 0.12);
+}
+
+.courses-inline-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 205px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .courses-inline-video {
+    max-width: 100%;
+  }
+}
