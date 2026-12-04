@@ -712,6 +712,10 @@ const PORTAL_CURSOS = [
         numero: 'MÓDULO 3',
         titulo: 'Autorregulación emocional',
         duracion: '2 horas',
+        video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso2.3.1.mp4'
+            },
         temas: [
           'Estrategias de autorregulación emocional',
           'Pasos para manejar emociones en el trabajo',
@@ -726,7 +730,11 @@ const PORTAL_CURSOS = [
               'Control de pensamientos: evitar que las ideas negativas dominen y cambiar el enfoque. Ejemplo: ver una crítica laboral como una oportunidad de mejora.',
               'Reconsideración emocional: reinterpretar una situación desde una perspectiva constructiva. Ejemplo: asumir una tarea fallida como aprendizaje para la próxima vez.',
               'Distanciamiento emocional: tomar unos minutos de distancia antes de responder cuando algo nos altera, evitando que el conflicto escale.'
-            ]
+            ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso2.3.2.mp4'
+            },
           },
           {
             titulo: 'Pasos para manejar las emociones en el ámbito laboral',
@@ -740,6 +748,10 @@ const PORTAL_CURSOS = [
               'Buscar soluciones enfocadas en resolver la dificultad.',
               'Aprender de cada experiencia e identificar oportunidades de mejora.'
             ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso2.3.3.mp4'
+            },
             cita: '“Autorregularse no es esconder emociones, sino responder de manera consciente, equilibrada y respetuosa.”'
           }
         ],
@@ -749,22 +761,54 @@ const PORTAL_CURSOS = [
           'Has finalizado el curso de Inteligencia Emocional. Aprueba este quiz para desbloquear tu certificado.',
         quiz: [
           {
-            pregunta: '1. ¿En qué consiste la estrategia de "distanciamiento emocional"?',
+            pregunta: '1. ¿Qué es la autorregulación emocional?',
             opciones: [
-              'En dejar de hablar definitivamente con los compañeros.',
-              'En tomar unos minutos de distancia antes de responder cuando algo nos altera para analizarlo con tranquilidad.',
-              'En negar que estamos molestos o estresados.'
+              'Evitar sentir emociones.',
+              'Reprimir los sentimientos.',
+              'Manejar nuestras emociones y reacciones de manera consciente.',
+              'Controlar las emociones de los demás.'
+            ],
+            correcta: 2
+          },
+          {
+            pregunta: '2. ¿Qué debemos hacer antes de reaccionar ante una situación que nos molesta?',
+            opciones: [
+              'Levantar la voz.',
+              'Hacer una pausa y recuperar la calma.',
+              'Culpar a otras personas.',
+              'Abandonar nuestras responsabilidades.'
             ],
             correcta: 1
           },
           {
-            pregunta: '2. ¿Autorregularse emocionalmente significa reprimir o esconder las emociones?',
+            pregunta: '3. ¿Qué es el distanciamiento emocional?',
             opciones: [
-              'Sí, nunca se deben expresar emociones en el trabajo.',
-              'No; significa comprenderlas y manejarlas para responder de forma consciente y respetuosa.',
-              'Solo aplica para los líderes de área.'
+              'Alejarse definitivamente de los compañeros.',
+              'Evitar solucionar los problemas.',
+              'Ignorar las emociones.',
+              'Tomar un momento para tranquilizarse antes de responder.'
             ],
-            correcta: 1
+            correcta: 3
+          },
+          {
+            pregunta: '4. ¿Cómo debemos recibir una crítica constructiva?',
+            opciones: [
+              'Escuchando y reconociendo oportunidades de mejora.',
+              'Respondiendo agresivamente.',
+              'Ignorando todos los comentarios.',
+              'Generando una discusión.'
+            ],
+            correcta: 0
+          },
+          {
+            pregunta: '5. ¿La autorregulación emocional significa dejar de sentir?',
+            opciones: [
+              'Sí, porque las emociones afectan el trabajo.',
+              'Sí, porque debemos ocultar lo que sentimos.',
+              'No, significa aprender a comprender y manejar nuestras emociones.',
+              'No, significa expresar todo sin límites.'
+            ],
+            correcta: 2
           }
         ]
       }
