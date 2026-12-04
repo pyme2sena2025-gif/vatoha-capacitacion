@@ -318,7 +318,11 @@ const PORTAL_CURSOS = [
               'Mejora el trabajo en equipo.',
               'Favorece el cumplimiento de las actividades.',
               'Promueve la autonomía y el crecimiento profesional.'
-            ]
+            ],
+            video: {
+              titulo: 'Delegacion y Acompañamiento',
+              url: 'assets/Modulo1.3.2.mp4'
+            },
           },
           {
             titulo: 'Herramientas prácticas',
