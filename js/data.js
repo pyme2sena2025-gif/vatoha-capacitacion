@@ -523,22 +523,54 @@ const PORTAL_CURSOS = [
           'Reconocer lo que sientes es el primer paso para responder con consciencia en lugar de reaccionar por impulso.',
         quiz: [
           {
-            pregunta: '1. ¿Por qué las emociones no se consideran "buenas" ni "malas"?',
+            pregunta: '1. ¿Qué es la inteligencia emocional?',
             opciones: [
-              'Porque no tienen ningún efecto en nuestras decisiones.',
-              'Porque son reacciones naturales y temporales que cumplen una función adaptativa.',
-              'Porque solo aparecen fuera del entorno laboral.'
+              'Evitar expresar sentimientos.',
+              'Reconocer, comprender y gestionar nuestras emociones y las de los demás.',
+              'Controlar las emociones de los compañeros.',
+              'Ignorar las situaciones difíciles.'
             ],
             correcta: 1
           },
           {
-            pregunta: '2. ¿Cuáles son los tres elementos que componen una emoción?',
+            pregunta: '2. ¿Cuál de las siguientes es una emoción básica?',
             opciones: [
-              'Respuesta física en el cuerpo, pensamiento/interpretación e impulso a la acción.',
-              'Enojo, tristeza y alegría únicamente.',
-              'Silencio, distancia y olvido.'
+              'Responsabilidad.',
+              'Disciplina.',
+              'Empatía.',
+              'Alegría.'
+            ],
+            correcta: 3
+          },
+          {
+            pregunta: '3. ¿Qué significa reconocer nuestras emociones?',
+            opciones: [
+              'Identificar lo que sentimos y comprender su origen.',
+              'Ocultar nuestros sentimientos.',
+              'Evitar hablar con los demás.',
+              'Reaccionar sin pensar.'
             ],
             correcta: 0
+          },
+          {
+            pregunta: '4. ¿Cómo podemos demostrar empatía en el trabajo?',
+            opciones: [
+              'Criticando las emociones de los demás.',
+              'Ignorando las preocupaciones.',
+              'Escuchando y comprendiendo las necesidades de los compañeros.',
+              'Imponiendo nuestras opiniones.'
+            ],
+            correcta: 2
+          },
+          {
+            pregunta: '5. ¿Por qué es importante reconocer las emociones?',
+            opciones: [
+              'Para evitar relacionarnos con otras personas.',
+              'Para mejorar el autocontrol y las relaciones laborales.',
+              'Para eliminar todas las emociones.',
+              'Para evitar asumir responsabilidades.'
+            ],
+            correcta: 1
           }
         ]
       },
