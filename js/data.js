@@ -1063,10 +1063,7 @@ const PORTAL_CURSOS = [
         numero: 'MÓDULO 3',
         titulo: 'Mediación y manejo de desacuerdos',
         duracion: '2 horas',
-        video: {
-              titulo: 'Manejo Del Estres Y Frustraciión',
-              url: 'assets/curso3.3.1.mp4'
-            },
+
         temas: [
           'Diferencia entre negociación y mediación',
           'Pasos para realizar una mediación laboral',
@@ -1120,10 +1117,7 @@ const PORTAL_CURSOS = [
                 ['Establecer canales de atención y capacitar', 'Facilita expresar inconformidades y fortalece habilidades.']
               ]
             },
-            video: {
-              titulo: 'Manejo Del Estres Y Frustraciión',
-              url: 'assets/curso3.3.4.mp4'
-            },
+            
           }
         ],
         actividad:
