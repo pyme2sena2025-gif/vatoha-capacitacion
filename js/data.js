@@ -321,7 +321,7 @@ const PORTAL_CURSOS = [
             ],
             video: {
               titulo: 'Delegacion y Acompañamiento',
-              url: 'assets/Modulo1.3.2.mp4'
+              url: 'assets/modulo1.3.2.mp4'
             },
           },
           {
@@ -359,7 +359,7 @@ const PORTAL_CURSOS = [
             },
             video: {
               titulo: 'Delegacion y Acompañamiento',
-              url: 'assets/Modulo1.3.3.mp4'
+              url: 'assets/modulo1.3.3.mp4'
             },
           },
           {
@@ -376,7 +376,7 @@ const PORTAL_CURSOS = [
             ],
             video: {
               titulo: 'Delegacion y Acompañamiento',
-              url: 'assets/Modulo1.3.4.mp4'
+              url: 'assets/modulo1.3.4.mp4'
             },
           }
         ],
