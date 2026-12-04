@@ -216,10 +216,6 @@ const PORTAL_CURSOS = [
                   'Revisar si la nueva distribución mejoró el cumplimiento de las tareas.'
                 ]
               ]
-            },
-            video: {
-              titulo: 'Herramientas prácticas para decidir',
-              url: 'assets/modulo1.2.3.mp4'
             }
           },
           {
@@ -232,7 +228,11 @@ const PORTAL_CURSOS = [
               'Evaluar las consecuencias de cada alternativa.',
               'Elegir la opción más adecuada.',
               'Comunicar la decisión y hacer seguimiento.'
-            ]
+            ],
+            video: {
+              titulo: 'Herramientas prácticas para decidir',
+              url: 'assets/modulo1.2.3.mp4'
+            },
           }
         ],
         actividad:
