@@ -1241,18 +1241,19 @@
 
 .courses-inline-video {
   width: 100%;
-  max-width: 380px;
+  max-width: 520px; /* Ajusta entre 460px y 600px según qué tan grande lo quieras */
   border-radius: 14px;
   overflow: hidden;
   background: #0b2225;
   border: 1px solid var(--line);
   box-shadow: 0 10px 24px rgba(15, 92, 92, 0.12);
 }
+
 .courses-inline-video video {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 205px;
+  max-height: 320px; /* Antes estaba en 205px y limitaba el tamaño del video */
   object-fit: contain;
 }
 
