@@ -579,6 +579,10 @@ const PORTAL_CURSOS = [
         numero: 'MÓDULO 2',
         titulo: 'Manejo del estrés y frustración',
         duracion: '2 horas',
+        video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.2.1.mp4'
+            },
         temas: [
           'Diferencia entre estrés y frustración',
           'Herramientas para manejarlos en el ámbito laboral',
@@ -603,7 +607,11 @@ const PORTAL_CURSOS = [
                   'Cuando algo no sale como planeábamos, encontramos obstáculos o no controlamos un resultado.'
                 ]
               ]
-            }
+            },
+            video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.2.2.mp4'
+            },
           },
           {
             titulo: 'Herramientas para manejarlos en el ámbito laboral',
@@ -620,7 +628,11 @@ const PORTAL_CURSOS = [
                 ['Resolución de problemas', 'Analizar las dificultades y buscar alternativas para superar los obstáculos.'],
                 ['Apoyo del equipo', 'Compartir las preocupaciones y solicitar ayuda cuando sea necesario.']
               ]
-            }
+            },
+            video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.2.3.mp4'
+            },
           },
           {
             titulo: 'Recomendaciones para el entorno laboral',
@@ -631,7 +643,11 @@ const PORTAL_CURSOS = [
               'Mantener una comunicación respetuosa con los compañeros.',
               'Comprender que los errores hacen parte del aprendizaje.',
               'Dedicar tiempo al descanso y al bienestar personal.'
-            ]
+            ],
+            video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.2.4.mp4'
+            },
           }
         ],
         actividad:
