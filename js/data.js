@@ -822,12 +822,20 @@ const PORTAL_CURSOS = [
     modalidad: 'e-learning',
     descripcion:
       'Fortalecer las habilidades para la resolución de conflictos mediante la identificación oportuna, la negociación, la mediación y el manejo adecuado de desacuerdos, promoviendo el diálogo y el respeto.',
+      video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.1.1.mp4'
+            },
     modulos: [
       {
         id: 'rc-m1',
         numero: 'MÓDULO 1',
         titulo: 'Identificación de conflictos laborales',
         duracion: '2 horas',
+        video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.1.2.mp4'
+            },
         temas: [
           'Tipos de conflictos laborales',
           'Principales causas y señales de alerta',
@@ -847,7 +855,11 @@ const PORTAL_CURSOS = [
                 ['Por responsabilidades', 'Falta de claridad en las tareas asignadas.'],
                 ['Por comunicación', 'Información incompleta o mal interpretada.']
               ]
-            }
+            },
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.1.3.mp4'
+            },
           },
           {
             titulo: 'Principales causas y señales de alerta',
@@ -855,7 +867,11 @@ const PORTAL_CURSOS = [
             lista: [
               'Causas frecuentes: falta de comunicación, funciones poco claras, distribución desigual de tareas, presión laboral e incumplimiento de compromisos.',
               'Señales visibles: discusiones frecuentes, falta de colaboración, comentarios negativos, dificultad para compartir información y tensión laboral.'
-            ]
+            ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.1.4.mp4'
+            },
           },
           {
             titulo: '¿Cómo identificar un conflicto?',
@@ -867,7 +883,11 @@ const PORTAL_CURSOS = [
               'Diferenciar los hechos comprobables de las suposiciones.',
               'Reconocer cómo afecta al equipo.',
               'Buscar posibles soluciones.'
-            ]
+            ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.1.5.mp4'
+            },
           }
         ],
         actividad:
@@ -876,20 +896,52 @@ const PORTAL_CURSOS = [
           'Identificar un conflicto a tiempo lo convierte en una oportunidad para mejorar procesos y fortalecer al equipo.',
         quiz: [
           {
-            pregunta: '1. ¿Qué tipo de conflicto surge por la falta de claridad en las tareas asignadas?',
+            pregunta: '1. ¿Qué es un conflicto laboral?',
             opciones: [
-              'Conflicto por responsabilidades',
-              'Conflicto interpersonal',
-              'Conflicto organizacional'
+              'Una actividad de integración.',
+              'Un desacuerdo entre trabajadores por diferencias de opiniones, intereses o responsabilidades.',
+              'Una reunión de trabajo.',
+              'Una estrategia de motivación.'
+            ],
+            correcta: 1
+          },
+          {
+            pregunta: '2. ¿Cuál es una causa frecuente de los conflictos laborales?',
+            opciones: [
+              'El reconocimiento de los logros.',
+              'La comunicación efectiva.',
+              'La colaboración entre compañeros.',
+              'La falta de comunicación.'
+            ],
+            correcta: 3
+          },
+          {
+            pregunta: '3. ¿Cuál de las siguientes situaciones puede ser una señal de conflicto?',
+            opciones: [
+              'Discusiones frecuentes y falta de colaboración.',
+              'Reconocimiento del trabajo.',
+              'Cumplimiento de acuerdos.',
+              'Comunicación respetuosa.'
             ],
             correcta: 0
           },
           {
-            pregunta: '2. Al analizar un conflicto laboral, ¿qué es fundamental diferenciar?',
+            pregunta: '4. ¿Qué debe hacerse para identificar un conflicto?',
             opciones: [
-              'Quién tiene mayor jerarquía.',
-              'Los hechos comprobables de las suposiciones.',
-              'Los rumores de pasillo.'
+              'Buscar culpables inmediatamente.',
+              'Ignorar las diferencias.',
+              'Escuchar a las personas involucradas e identificar las causas.',
+              'Tomar decisiones sin conocer los hechos.'
+            ],
+            correcta: 2
+          },
+          {
+            pregunta: '5. ¿Por qué es importante identificar los conflictos a tiempo?',
+            opciones: [
+              'Para generar sanciones.',
+              'Para evitar que aumenten y afecten el ambiente laboral.',
+              'Para impedir el diálogo.',
+              'Para aumentar las diferencias.'
             ],
             correcta: 1
           }
