@@ -952,6 +952,10 @@ const PORTAL_CURSOS = [
         numero: 'MÓDULO 2',
         titulo: 'Negociación y búsqueda de soluciones',
         duracion: '2 horas',
+        video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.1.mp4'
+            },
         temas: [
           'Principios de una negociación efectiva',
           'Etapas de la negociación',
@@ -973,7 +977,11 @@ const PORTAL_CURSOS = [
                 ['Cooperación', 'Trabajar juntos para encontrar soluciones.'],
                 ['Compromiso', 'Cumplir los acuerdos establecidos.']
               ]
-            }
+            },
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.2.mp4'
+            },
           },
           {
             titulo: 'Etapas de una negociación',
@@ -986,6 +994,10 @@ const PORTAL_CURSOS = [
               'Acuerdos: elegir una alternativa realista que beneficie a las partes.',
               'Seguimiento: verificar que los compromisos se cumplan.'
             ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.3.mp4'
+            },
             cita: '“Concéntrate en el problema y los intereses comunes, nunca en atacar a las personas.”'
           }
         ],
@@ -993,99 +1005,6 @@ const PORTAL_CURSOS = [
           'Plantea un acuerdo de trabajo (qué se hará, quién lo hará y cuándo se revisará) para resolver un cuello de botella entre dos puestos.',
         conclusion:
           'Una negociación basada en respeto y escucha activa fortalece las relaciones y organiza el trabajo.',
-        quiz: [
-          {
-            pregunta: '1. ¿En qué debemos concentrarnos para encontrar soluciones durante una negociación?',
-            opciones: [
-              'En atacar a la persona con la que tenemos diferencias.',
-              'En el problema y los intereses comunes.',
-              'En imponer nuestra opinión a toda costa.'
-            ],
-            correcta: 1
-          },
-          {
-            pregunta: '2. ¿Cuál es la última etapa de una negociación efectiva?',
-            opciones: [
-              'Seguimiento: verificar que los compromisos se cumplan.',
-              'Preparación inicial.',
-              'Discusión de culpables.'
-            ],
-            correcta: 0
-          }
-        ]
-      },
-      {
-        id: 'rc-m3',
-        numero: 'MÓDULO 3',
-        titulo: 'Mediación y manejo de desacuerdos',
-        duracion: '2 horas',
-        video: {
-              titulo: 'Manejo Del Estres Y Frustraciión',
-              url: 'assets/curso3.2.1.mp4'
-            },
-        temas: [
-          'Diferencia entre negociación y mediación',
-          'Pasos para realizar una mediación laboral',
-          'Prevención de conflictos y canales formales'
-        ],
-        conceptos: [
-          {
-            titulo: 'Diferencia entre negociación y mediación',
-            texto:
-              'Cuando las partes no logran acordar directamente, interviene una tercera persona neutral e imparcial:',
-            tabla: {
-              columnas: ['Negociación', 'Mediación'],
-              filas: [
-                ['Las personas dialogan directamente.', 'Una persona neutral facilita el diálogo.'],
-                ['No necesita un intermediario.', 'Cuenta con una persona mediadora.'],
-                ['Los participantes proponen soluciones.', 'La persona mediadora ayuda a encontrar alternativas.'],
-                ['Los participantes construyen el acuerdo.', 'Las partes deciden voluntariamente el acuerdo.']
-              ]
-            },
-            video: {
-              titulo: 'Manejo Del Estres Y Frustraciión',
-              url: 'assets/curso3.2.2.mp4'
-            },
-          },
-          {
-            titulo: 'Pasos para realizar una mediación y atención prioritaria',
-            texto: 'Guía de actuación para el mediador y el equipo:',
-            pasos: [
-              'Preparar un espacio tranquilo y confidencial para conversar.',
-              'Escuchar a cada persona sin interrupciones y mantener imparcialidad.',
-              'Identificar el problema principal y las necesidades de cada parte.',
-              'Facilitar el diálogo respetuoso y proponer alternativas.',
-              'Establecer compromisos claros y verificar su cumplimiento.'
-            ],
-            video: {
-              titulo: 'Manejo Del Estres Y Frustraciión',
-              url: 'assets/curso3.2.3.mp4'
-            },
-            cita: '“Importante: Los casos de acoso, violencia, amenazas o discriminación deben comunicarse a los canales formales de la empresa y recibir atención especializada; no deben tratarse como simples desacuerdos.”'
-          },
-          {
-            titulo: '¿Cómo prevenir nuevos conflictos?',
-            texto: 'Acciones preventivas permanentes en VATOHA Ingeniería S.A.S.:',
-            tabla: {
-              columnas: ['Acción preventiva', 'Beneficio directo'],
-              filas: [
-                ['Definir las funciones', 'Evita confusiones y duplicidad de tareas.'],
-                ['Realizar reuniones periódicas', 'Permite identificar dificultades a tiempo.'],
-                ['Mejorar la comunicación', 'Evita malos entendidos operativos.'],
-                ['Promover el respeto y reconocer aportes', 'Fortalece las relaciones y la motivación.'],
-                ['Establecer canales de atención y capacitar', 'Facilita expresar inconformidades y fortalece habilidades.']
-              ]
-            },
-            video: {
-              titulo: 'Manejo Del Estres Y Frustraciión',
-              url: 'assets/curso3.2.4.mp4'
-            },
-          }
-        ],
-        actividad:
-          'Define dos acciones preventivas de la tabla que implementarás en tu grupo de trabajo durante el próximo mes.',
-        conclusion:
-          'Has finalizado el curso de Resolución de Conflictos. Aprueba este quiz para obtener tu certificado.',
         quiz: [
           {
             pregunta: '1. ¿Qué es la negociación laboral?',
@@ -1136,6 +1055,131 @@ const PORTAL_CURSOS = [
               'Para modificar las decisiones sin consultar.'
             ],
             correcta: 2
+          }
+        ]
+      },
+      {
+        id: 'rc-m3',
+        numero: 'MÓDULO 3',
+        titulo: 'Mediación y manejo de desacuerdos',
+        duracion: '2 horas',
+        video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.3.1.mp4'
+            },
+        temas: [
+          'Diferencia entre negociación y mediación',
+          'Pasos para realizar una mediación laboral',
+          'Prevención de conflictos y canales formales'
+        ],
+        conceptos: [
+          {
+            titulo: 'Diferencia entre negociación y mediación',
+            texto:
+              'Cuando las partes no logran acordar directamente, interviene una tercera persona neutral e imparcial:',
+            tabla: {
+              columnas: ['Negociación', 'Mediación'],
+              filas: [
+                ['Las personas dialogan directamente.', 'Una persona neutral facilita el diálogo.'],
+                ['No necesita un intermediario.', 'Cuenta con una persona mediadora.'],
+                ['Los participantes proponen soluciones.', 'La persona mediadora ayuda a encontrar alternativas.'],
+                ['Los participantes construyen el acuerdo.', 'Las partes deciden voluntariamente el acuerdo.']
+              ]
+            },
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.3.2.mp4'
+            },
+          },
+          {
+            titulo: 'Pasos para realizar una mediación y atención prioritaria',
+            texto: 'Guía de actuación para el mediador y el equipo:',
+            pasos: [
+              'Preparar un espacio tranquilo y confidencial para conversar.',
+              'Escuchar a cada persona sin interrupciones y mantener imparcialidad.',
+              'Identificar el problema principal y las necesidades de cada parte.',
+              'Facilitar el diálogo respetuoso y proponer alternativas.',
+              'Establecer compromisos claros y verificar su cumplimiento.'
+            ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.3.3.mp4'
+            },
+            cita: '“Importante: Los casos de acoso, violencia, amenazas o discriminación deben comunicarse a los canales formales de la empresa y recibir atención especializada; no deben tratarse como simples desacuerdos.”'
+          },
+          {
+            titulo: '¿Cómo prevenir nuevos conflictos?',
+            texto: 'Acciones preventivas permanentes en VATOHA Ingeniería S.A.S.:',
+            tabla: {
+              columnas: ['Acción preventiva', 'Beneficio directo'],
+              filas: [
+                ['Definir las funciones', 'Evita confusiones y duplicidad de tareas.'],
+                ['Realizar reuniones periódicas', 'Permite identificar dificultades a tiempo.'],
+                ['Mejorar la comunicación', 'Evita malos entendidos operativos.'],
+                ['Promover el respeto y reconocer aportes', 'Fortalece las relaciones y la motivación.'],
+                ['Establecer canales de atención y capacitar', 'Facilita expresar inconformidades y fortalece habilidades.']
+              ]
+            },
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.3.4.mp4'
+            },
+          }
+        ],
+        actividad:
+          'Define dos acciones preventivas de la tabla que implementarás en tu grupo de trabajo durante el próximo mes.',
+        conclusion:
+          'Has finalizado el curso de Resolución de Conflictos. Aprueba este quiz para obtener tu certificado.',
+        quiz: [
+          {
+            pregunta: '1. ¿Qué es la mediación laboral?',
+            opciones: [
+              'Un proceso en el que una persona neutral facilita el diálogo entre quienes tienen un conflicto.',
+              'Una reunión para asignar sanciones.',
+              'Una estrategia para imponer decisiones.',
+              'Una actividad de evaluación del desempeño.'
+            ],
+            correcta: 0
+          },
+          {
+            pregunta: '2. ¿Cuál es la función de una persona mediadora?',
+            opciones: [
+              'Favorecer a una de las partes.',
+              'Decidir quién tiene la razón.',
+              'Imponer una solución.',
+              'Facilitar el diálogo y ayudar a construir acuerdos.'
+            ],
+            correcta: 3
+          },
+          {
+            pregunta: '3. ¿Cuál es la principal diferencia entre negociación y mediación?',
+            opciones: [
+              'No existe ninguna diferencia.',
+              'La mediación cuenta con una tercera persona neutral que facilita el diálogo.',
+              'La negociación necesita obligatoriamente un juez.',
+              'La mediación no permite llegar a acuerdos.'
+            ],
+            correcta: 1
+          },
+          {
+            pregunta: '4. ¿Qué debemos hacer ante un desacuerdo con un compañero?',
+            opciones: [
+              'Responder con comentarios ofensivos.',
+              'Evitar escuchar su opinión.',
+              'Mantener la calma y buscar soluciones mediante el diálogo.',
+              'Generar discusiones con otros compañeros.'
+            ],
+            correcta: 2
+          },
+          {
+            pregunta: '5. ¿Cómo deben manejarse los casos de acoso, amenazas o discriminación?',
+            opciones: [
+              'Comunicarlos a los canales correspondientes de la empresa para recibir atención adecuada.',
+              'Ignorarlos para evitar problemas.',
+              'Resolverlos únicamente entre compañeros.',
+              'Considerarlos desacuerdos normales.'
+            ],
+            correcta: 0
           }
         ]
       }
