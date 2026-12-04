@@ -1019,6 +1019,10 @@ const PORTAL_CURSOS = [
         numero: 'MÓDULO 3',
         titulo: 'Mediación y manejo de desacuerdos',
         duracion: '2 horas',
+        video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.1.mp4'
+            },
         temas: [
           'Diferencia entre negociación y mediación',
           'Pasos para realizar una mediación laboral',
@@ -1037,7 +1041,11 @@ const PORTAL_CURSOS = [
                 ['Los participantes proponen soluciones.', 'La persona mediadora ayuda a encontrar alternativas.'],
                 ['Los participantes construyen el acuerdo.', 'Las partes deciden voluntariamente el acuerdo.']
               ]
-            }
+            },
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.2.mp4'
+            },
           },
           {
             titulo: 'Pasos para realizar una mediación y atención prioritaria',
@@ -1049,6 +1057,10 @@ const PORTAL_CURSOS = [
               'Facilitar el diálogo respetuoso y proponer alternativas.',
               'Establecer compromisos claros y verificar su cumplimiento.'
             ],
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.3.mp4'
+            },
             cita: '“Importante: Los casos de acoso, violencia, amenazas o discriminación deben comunicarse a los canales formales de la empresa y recibir atención especializada; no deben tratarse como simples desacuerdos.”'
           },
           {
@@ -1063,7 +1075,11 @@ const PORTAL_CURSOS = [
                 ['Promover el respeto y reconocer aportes', 'Fortalece las relaciones y la motivación.'],
                 ['Establecer canales de atención y capacitar', 'Facilita expresar inconformidades y fortalece habilidades.']
               ]
-            }
+            },
+            video: {
+              titulo: 'Manejo Del Estres Y Frustraciión',
+              url: 'assets/curso3.2.4.mp4'
+            },
           }
         ],
         actividad:
@@ -1072,22 +1088,54 @@ const PORTAL_CURSOS = [
           'Has finalizado el curso de Resolución de Conflictos. Aprueba este quiz para obtener tu certificado.',
         quiz: [
           {
-            pregunta: '1. ¿Cuál es la principal diferencia entre negociación y mediación?',
+            pregunta: '1. ¿Qué es la negociación laboral?',
             opciones: [
-              'En la mediación interviene una tercera persona neutral que facilita el diálogo sin imponer decisiones.',
-              'En la negociación siempre interviene un juez.',
-              'No existe ninguna diferencia entre ambas.'
+              'Imponer una decisión.',
+              'Evitar hablar de los problemas.',
+              'Un proceso de diálogo para construir acuerdos.',
+              'Buscar responsables de los conflictos.'
+            ],
+            correcta: 2
+          },
+          {
+            pregunta: '2. ¿Qué principio permite comprender las opiniones de los demás?',
+            opciones: [
+              'Escucha activa.',
+              'Imposición.',
+              'Competencia.',
+              'Autoridad.'
             ],
             correcta: 0
           },
           {
-            pregunta: '2. ¿Cómo deben manejarse los casos de acoso, violencia, amenazas o discriminación?',
+            pregunta: '3. Dos compañeros tienen diferencias sobre la distribución de tareas. ¿Qué deberían hacer?',
             opciones: [
-              'Como un simple desacuerdo cotidiano entre compañeros.',
-              'Comunicándolos a los canales formales de la empresa para que reciban atención especializada.',
-              'Ignorándolos para evitar tensión.'
+              'Dejar de trabajar juntos.',
+              'Discutir hasta imponer una opinión.',
+              'Ignorar las responsabilidades.',
+              'Dialogar y buscar una distribución adecuada de las actividades.'
+            ],
+            correcta: 3
+          },
+          {
+            pregunta: '4. ¿Cuál es una etapa de la negociación?',
+            opciones: [
+              'Imposición.',
+              'Identificación de necesidades.',
+              'Desinterés.',
+              'Exclusión.'
             ],
             correcta: 1
+          },
+          {
+            pregunta: '5. ¿Por qué es importante realizar seguimiento a los acuerdos?',
+            opciones: [
+              'Para generar nuevos desacuerdos.',
+              'Para evitar responsabilidades.',
+              'Para verificar que los compromisos se cumplan.',
+              'Para modificar las decisiones sin consultar.'
+            ],
+            correcta: 2
           }
         ]
       }
