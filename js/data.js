@@ -439,7 +439,7 @@ const PORTAL_CURSOS = [
       }
     ]
   },
-
+    
   {
     id: 'inteligencia-emocional',
     categoria: 'Bienestar y Desarrollo Personal',
@@ -447,12 +447,20 @@ const PORTAL_CURSOS = [
     modalidad: 'e-learning',
     descripcion:
       'Fortalecer la inteligencia emocional mediante el reconocimiento y comprensión de las emociones, el manejo del estrés y la frustración, y el desarrollo de la autorregulación emocional en el entorno laboral.',
+      video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.1.1.mp4'
+            },
     modulos: [
       {
         id: 'ie-m1',
         numero: 'MÓDULO 1',
         titulo: 'Reconocimiento de emociones',
         duracion: '2 horas',
+        video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.1.2.mp4'
+            },
         temas: [
           'Componentes de la inteligencia emocional',
           '¿Qué son las emociones y cuáles son los tipos principales?',
@@ -469,7 +477,11 @@ const PORTAL_CURSOS = [
               'Motivación: orientar la energía emocional hacia metas, perseverancia y adaptación.',
               'Empatía: percibir y comprender las emociones, perspectivas y necesidades de otras personas.',
               'Habilidades sociales: comunicarse con claridad, resolver conflictos y construir relaciones efectivas.'
-            ]
+            ],
+            video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.1.3.mp4'
+            },
           },
           {
             titulo: 'Tipos principales de emociones',
@@ -482,7 +494,11 @@ const PORTAL_CURSOS = [
               'Miedo: nos alerta ante posibles peligros o situaciones desconocidas.',
               'Sorpresa: aparece ante acontecimientos inesperados.',
               'Asco: reacción de rechazo frente a algo desagradable.'
-            ]
+            ],
+            video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.1.4.mp4'
+            },
           },
           {
             titulo: '¿Cómo reconocer nuestras emociones en el trabajo?',
@@ -494,7 +510,11 @@ const PORTAL_CURSOS = [
               'Observa tus reacciones: presta atención a tus pensamientos y sensaciones físicas.',
               'Acepta tus emociones: comprende que son naturales y cumplen una función.',
               'Expresa lo que sientes: comunica tus emociones de manera adecuada y respetuosa.'
-            ]
+            ],
+            video: {
+              titulo: 'Inteligencia-Emocional',
+              url: 'assets/curso2.1.5.mp4'
+            },
           }
         ],
         actividad:
