@@ -580,7 +580,7 @@ const PORTAL_CURSOS = [
         titulo: 'Manejo del estrés y frustración',
         duracion: '2 horas',
         video: {
-              titulo: 'Inteligencia-Emocional',
+              titulo: 'Manejo Del Estres Y Frustraciión',
               url: 'assets/curso2.2.1.mp4'
             },
         temas: [
