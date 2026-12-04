@@ -356,7 +356,11 @@ const PORTAL_CURSOS = [
                   'Realizar reuniones breves para revisar avances y apoyar ante posibles dificultades.'
                 ]
               ]
-            }
+            },
+            video: {
+              titulo: 'Delegacion y Acompañamiento',
+              url: 'assets/Modulo1.3.3.mp4'
+            },
           },
           {
             titulo: '¿Cómo delegar correctamente?',
@@ -369,7 +373,11 @@ const PORTAL_CURSOS = [
               'Establecer tiempos y responsabilidades.',
               'Acompañar el proceso sin limitar la autonomía.',
               'Evaluar los resultados y brindar retroalimentación.'
-            ]
+            ],
+            video: {
+              titulo: 'Delegacion y Acompañamiento',
+              url: 'assets/Modulo1.3.4.mp4'
+            },
           }
         ],
         actividad:
